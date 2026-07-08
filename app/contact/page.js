@@ -90,7 +90,7 @@ export default function ContactPage() {
         <div className="container">
           <div className="map-frame" data-animate>
             <iframe
-              src="https://maps.google.com/maps?q=50.3773411,-4.1347716&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2529.7!2d-4.1347716!3d50.3773411!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x486cecfbd5e7709d%3A0x32cf213b4e3f69e8!2sSplash%20Of%20Colour!5e0!3m2!1sen!2suk!4v1720368000000!5m2!1sen!2suk"
               width="100%"
               height="100%"
               style={{ border: 0, display: 'block' }}
